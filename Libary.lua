@@ -11,16 +11,16 @@ local PlayerMouse = Player:GetMouse()
 local redzlib = {
 	Themes = {
 
-        CustomGradient = {
+        BlackGradient = {
             ["Color Hub 1"] = ColorSequence.new({
-                ColorSequenceKeypoint.new(0.00, Color3.fromRGB(230, 230, 230)), -- cinza claro
-                ColorSequenceKeypoint.new(1.00, Color3.fromRGB(30, 30, 30))    -- cinza escuro
+                ColorSequenceKeypoint.new(0.00, Color3.fromRGB(0, 0, 0)),     
+                ColorSequenceKeypoint.new(1.00, Color3.fromRGB(40, 40, 40))   
             }),
-            ["Color Hub 2"] = Color3.fromRGB(40, 40, 40),
+            ["Color Hub 2"] = Color3.fromRGB(20, 20, 20),
             ["Color Stroke"] = Color3.fromRGB(60, 60, 60),
             ["Color Theme"] = Color3.fromRGB(255, 255, 255),
-            ["Color Text"] = Color3.fromRGB(240, 240, 240),
-            ["Color Dark Text"] = Color3.fromRGB(180, 180, 180)
+            ["Color Text"] = Color3.fromRGB(230, 245, 255),
+            ["Color Dark Text"] = Color3.fromRGB(180, 190, 200)
         },
 
 		Darker = {
@@ -66,7 +66,7 @@ local redzlib = {
 	Save = {
 		UISize = {550, 380},
 		TabSize = 160,
-		Theme = "CustomGradient"
+		Theme = "BlackGradient"
 	},
 	Settings = {},
 	Connection = {},
